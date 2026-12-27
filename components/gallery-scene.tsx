@@ -6,7 +6,7 @@ const entries=[
 {image:'/assets/scent-10.webp',name:'ScentSync',url:'/work/project-one-f5w4d-z9nem-s3jda-eyssk-73f62-tmxz9-9jkyc',p:[-.9,1.25,.2],r:[.04,.18,-.12],size:[2.3,1.65]},
 {image:'/assets/art-4.webp',name:'Line Busy',url:'/creative-practice',p:[1.45,1.85,-.7],r:[-.03,-.22,.12],size:[1.35,1.65]},
 {image:'/assets/rem-2.webp',name:'REM.log',url:'/work/remlog',p:[1.15,-.45,.5],r:[.03,-.15,.08],size:[2.1,1.35]},
-{image:'/assets/stem-current-home.webp',name:'STEM Math Connections Explorer',url:'/work/stem-math-connections-explorer',p:[-1.45,-1.35,.1],r:[-.02,.2,-.1],size:[1.8,1.22]},
+{image:'/assets/stem-explorer-home.webp',name:'STEM–Math Connections Explorer',url:'/work/stem-math-connections-explorer',p:[-1.45,-1.35,.1],r:[-.02,.2,-.1],size:[1.8,1.22]},
 {image:'/assets/home-3.webp',name:'Creative Practice',url:'/creative-practice',p:[.6,-2.05,-.45],r:[-.06,-.18,.1],size:[1.15,1.55]}
 ];
 type Props={mode:'space'|'index';progress:React.MutableRefObject<number>;onHover:(name:string)=>void;onNavigate:(url:string)=>void;onReady:()=>void;active:boolean};
