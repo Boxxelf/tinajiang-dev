@@ -85,15 +85,17 @@ export const projects:Project[]=
   },
   {
     "slug": "stem-math-connections-explorer",
-    "title": "STEM Math Connections Explorer",
+    "title": "STEM–Math Connections Explorer",
     "category": "Data visualization",
     "year": "2025–present",
     "tagline": "Making the connections in learning visible.",
-    "image": "/assets/stem-current-home.webp",
-    "alt": "Calculus notation from the current STEM Math Connections Explorer website",
+    "image": "/assets/stem-explorer-home.webp",
+    "alt": "Redesigned homepage of the STEM–Math Connections Explorer, titled Mapping How Calculus Connects to Degree Pathways",
+    "cardImage": "/assets/stem-explorer-card.webp",
+    "cardAlt": "STEM–Math Connections Explorer homepage, titled Mapping How Calculus Connects to Degree Pathways",
     "role": "Developer & Visualization Designer",
     "tools": "D3.js, JavaScript, HTML / CSS, Mermaid",
-    "team": "ETS & WestEd / Degree Mapping Project",
+    "team": "ETS & WestEd / Degree Mapping Project, supported by the Gates Foundation",
     "intro": "An interactive exploration of how calculus supports advanced courses in Computer Science and Mechanical Engineering. Built for the ETS and WestEd Degree Mapping Project, it helps educators, researchers, and students trace concepts across degree pathways.",
     "sections": [
       {
@@ -102,23 +104,37 @@ export const projects:Project[]=
       },
       {
         "title": "Two disciplines. Connected foundations.",
-        "text": "Computer Science and Mechanical Engineering have dedicated mapping tools. Visitors can select discipline-specific areas or topics and explore the related calculus concepts, connection strengths, and written rationales."
+        "text": "Computer Science and Mechanical Engineering each have a dedicated mapping tool built on the same 65 topics from Calculus I and II. Visitors select whole courses or individual topics, from machine learning and computer graphics to dynamics and fluid mechanics, and see which calculus ideas support them.",
+        "image": "/assets/stem-explorer-mappings.webp",
+        "caption": "The homepage leads into a dedicated mapping for each discipline."
       },
       {
-        "title": "Two ways to explore the same relationships.",
-        "text": "A ranked list surfaces calculus concepts most strongly connected to selected topics. The concept map supports zooming, panning, and discovery across clusters. Multi-select filters and written rationales help visitors understand both the strength and meaning of each connection."
+        "title": "Start with the map. Switch to the list.",
+        "text": "The explorer opens on the full concept map, where visitors can zoom, pan, and follow prerequisites across calculus. A second view lists the calculus topics connected to a selection and can be sorted by number of connections, so the most relevant ideas come first.",
+        "image": "/assets/stem-explorer-filtered.webp",
+        "caption": "Selecting Machine Learning highlights the calculus topics it draws on."
       },
       {
-        "title": "A maintainable path from concepts to a graph.",
-        "text": "I built the front end with HTML, CSS, vanilla JavaScript, and D3.js. A data pipeline converts structured concept definitions, including Mermaid maps, into graph-ready JSON. Topic labels and rationale datasets keep the visual interface connected to the curriculum research."
+        "title": "Every connection comes with a reason.",
+        "text": "Choosing a calculus topic, from the map or the list, opens written rationales beside it. Each one explains how the idea is used in the selected coursework, with mathematical notation where it helps.",
+        "image": "/assets/stem-explorer-rationale.webp",
+        "caption": "The ranked list beside written rationales for basic differentiation rules in Machine Learning."
       },
       {
         "title": "Making a dense network approachable.",
-        "text": "The work includes responsive graph behavior, sorting, onboarding, informative empty states, and transitions that explain what changed after filtering. The underlying mappings draw on syllabi, textbooks, and expert review. The static architecture supports version-controlled releases through GitHub Pages."
+        "text": "Color carries most of the explanation. Blue marks Calculus I and green marks Calculus II. After a selection, a red glow marks connected topics, solid gray marks topics that are only prerequisites, and everything else fades back. A legend stays on the map, supported by step-by-step instructions, informative empty states, and a dark theme."
       },
       {
-        "title": "Explore the current version.",
-        "text": "The live project includes the latest degree mappings, usage guidance, methods, team information, and dissemination updates. Open the explorer below to work directly with the current release."
+        "title": "A redesign in the ETS visual language.",
+        "text": "The latest version brings the homepage, supporting pages, and both explorers into one visual system. Serif headlines, a warm reading background, and dark navigation connect the tool to the ETS Research Institute, while the homepage leads visitors directly to the two mappings."
+      },
+      {
+        "title": "A maintainable path from concepts to a graph.",
+        "text": "I built the front end with HTML, CSS, vanilla JavaScript, and D3.js. A data pipeline converts structured concept definitions, including Mermaid maps, into graph-ready JSON. Topic labels and rationale datasets keep the visual interface connected to the curriculum research, which draws on syllabi, textbooks, and expert review."
+      },
+      {
+        "title": "Shared with the research community.",
+        "text": "The project team has shared the mapping work through a 2026 Gates Foundation research and development convening and the 2026 AERA Annual Meeting. A paper on the conceptual mapping tool is in press for the ACM ITiCSE conference proceedings."
       }
     ],
     "link": "https://boxxelf.github.io/STEM-Math-Connections-Explorer/",

@@ -850,5 +850,29 @@
   "/assets/alvin-cover-thumb.webp": [
     480,
     640
+  ],
+  "/assets/stem-explorer-filtered.webp": [
+    2000,
+    1250
+  ],
+  "/assets/stem-explorer-rationale.webp": [
+    2000,
+    1250
+  ],
+  "/assets/stem-explorer-home.webp": [
+    2000,
+    1128
+  ],
+  "/assets/stem-explorer-card.webp": [
+    1200,
+    1600
+  ],
+  "/assets/stem-explorer-card-thumb.webp": [
+    420,
+    560
+  ],
+  "/assets/stem-explorer-mappings.webp": [
+    2000,
+    1075
   ]
 }

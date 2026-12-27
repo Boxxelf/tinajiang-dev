@@ -82,5 +82,25 @@
   {
     "file": "tina-portrait.webp",
     "source": "User-supplied tina-portrait.JPG"
+  },
+  {
+    "file": "stem-explorer-card.webp",
+    "source": "Screenshot, 2026-12-26: https://boxxelf.github.io/STEM-Math-Connections-Explorer/index.html"
+  },
+  {
+    "file": "stem-explorer-filtered.webp",
+    "source": "Screenshot, 2026-12-26: https://boxxelf.github.io/STEM-Math-Connections-Explorer/cs.html"
+  },
+  {
+    "file": "stem-explorer-rationale.webp",
+    "source": "Screenshot, 2026-12-26: https://boxxelf.github.io/STEM-Math-Connections-Explorer/cs.html"
+  },
+  {
+    "file": "stem-explorer-home.webp",
+    "source": "Screenshot, 2026-12-26: https://boxxelf.github.io/STEM-Math-Connections-Explorer/index.html"
+  },
+  {
+    "file": "stem-explorer-mappings.webp",
+    "source": "Screenshot, 2026-12-26: https://boxxelf.github.io/STEM-Math-Connections-Explorer/index.html"
   }
 ]

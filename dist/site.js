@@ -16,7 +16,7 @@ document.querySelector('#load-explorer')?.addEventListener('click',event=>{
  const host=document.querySelector('#explorer-frame');
  const frame=document.createElement('iframe');
  frame.src='https://boxxelf.github.io/STEM-Math-Connections-Explorer/';
- frame.title='Current STEM Math Connections Explorer';
+ frame.title='Current STEM–Math Connections Explorer';
  frame.loading='lazy';
  frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-popups');
  host.replaceChildren(frame);host.hidden=false;event.currentTarget.hidden=true;
